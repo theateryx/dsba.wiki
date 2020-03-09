@@ -1,1 +1,1 @@
-LSP
+Preparation for Market Basket analysis project
